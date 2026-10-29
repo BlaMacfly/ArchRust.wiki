@@ -1,0 +1,1 @@
+[ArchRust](https://github.com/BlaMacfly/ArchRust) · [ArchCore](https://github.com/BlaMacfly/ArchCore) · GPL-3.0-or-later · ArchLord est une marque de ses détenteurs de droits / ArchLord is a trademark of its rights holders
