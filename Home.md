@@ -12,6 +12,7 @@ Bienvenue sur le wiki d'**ArchRust**. Le code source est dans le
   compte en cours de jeu
 - [[IDs des assets|FR-IDs-des-assets]] : le nom de chaque asset du client, le catalogue, les familles
 - [[Packs et manifeste|FR-Packs-et-manifeste]] : dossiers, `patch.toml`, priorités, partage
+- [[Fenêtres natives et AddOns|FR-Fenetres-natives]] : déplacer, masquer, estomper la minicarte, la barre de compétences et les autres fenêtres d'Archonia depuis un AddOn Lua
 
 ArchRust ne contient aucune donnée du jeu : il faut posséder son propre client ArchLord.
 
@@ -27,5 +28,6 @@ Welcome to the **ArchRust** wiki. The source code is in the
   playing
 - [[Asset IDs|EN-Asset-IDs]]: the name of every client asset, the catalogue, the families
 - [[Packs and manifest|EN-Packs-and-manifest]]: folders, `patch.toml`, priorities, sharing
+- [[Native windows and AddOns|EN-Native-windows]]: move, hide and fade the minimap, the skill bar and the other Archonia windows from a Lua AddOn
 
 ArchRust contains no game data: you need your own ArchLord client.
